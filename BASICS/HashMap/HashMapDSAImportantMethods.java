@@ -36,6 +36,18 @@ public class HashMapDSAImportantMethods {
         map.putIfAbsent(56,31 );
         System.out.println("put  if absent 56"+map);
 
+        // revision
+        System.out.println(frequency());
     }
-    
+ 
+    public static Map<Integer ,Integer> frequency()
+    {
+        int ar[]={1,2,3,4,5,8,1,1,3,4,5};
+        Map<Integer, Integer > count = new HashMap<>();
+        for(int num:ar)
+        {
+            count.put(num, count.getOrDefault(num,0)+1);
+        }
+        return count;
+    }
 }
